@@ -1,0 +1,74 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+*.tmp
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+
+# IntelliJ IDEA-specific files
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# IntelliJ IDEA Module settings files
+out/
+*.iml
+
+# Generated files
+target/
+build/
+
+# Maven specific
+log/
+!.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+**/mvn*.log
+**/pom.xml.tag
+**/pom.xml.releaseBackup
+**/pom.xml.versionsBackup
+**/pom.xml.next
+release.properties
+
+# Gradle specific
+.gradle/
+build/
+.gradle-cache/
+
+# Java build directories
+bin/
+build/
+
+# Eclipse specific
+.settings/
+*.classpath
+*.project
+.metadata/
+.temp/
+
+# macOS-specific files
+.DS_Store
+
+# Windows-specific files
+Thumbs.db
+
+src/main/resources
+src/test/resources

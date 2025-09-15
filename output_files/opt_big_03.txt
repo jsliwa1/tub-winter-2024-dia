@@ -1,0 +1,11 @@
+Execution time: 50128 ms.
+
+Received ErrorCodes:
+SUCCESS: 47748
+FAILURE: 0
+NO_AVAIL_RES: 0
+
+Correctly processed documents: 9600
+Incorrectly processed documents: 0
+Incorrectly processed documents Ids: []
+
